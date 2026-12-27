@@ -4,7 +4,7 @@ Practical AI agent skills for everyday professional work. Use them to challenge 
 
 The Community collection is free for personal and internal business use under the [Free Community License 1.0](LICENSE.md). Download the reviewed, versioned skill packages below, rather than cloning this repository to install them.
 
-**[Download the current collection — Community v0.2.0](https://github.com/robbrechtvanamerongen/business-skills-community/releases/tag/v0.2.0)** · Published 24 December 2026.
+**[Download the current collection — Community v0.2.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0)** · Published 24 December 2026.
 
 ## Skills included
 
@@ -30,16 +30,16 @@ The skill is advisory. It supports human reasoning rather than replacing profess
 
 ## Download and install
 
-Use the attached assets from the [immutable Community v0.2.0 release](https://github.com/robbrechtvanamerongen/business-skills-community/releases/tag/v0.2.0), not GitHub's automatically generated source archives.
+Use the attached assets from the [immutable Community v0.2.0 release](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0), not GitHub's automatically generated source archives.
 
 | Package | Intended client |
 | --- | --- |
-| [APM bundle (both skills)](https://github.com/robbrechtvanamerongen/business-skills-community/releases/download/v0.2.0/business-skills-community-0.2.0.zip) | Claude Code, GitHub Copilot, OpenAI Codex |
-| [Native multi-skill ZIP](https://github.com/robbrechtvanamerongen/business-skills-community/releases/download/v0.2.0/skill.zip) | Clients supporting this native skill ZIP layout; confirm compatibility before importing |
-| [Critical Thinking Microsoft 365 Copilot ZIP](https://github.com/robbrechtvanamerongen/business-skills-community/releases/download/v0.2.0/critical-thinking-debate-argumentation-m365-copilot-0.2.0.zip) | Supported Copilot Chat / Copilot Studio skill upload |
-| [Hello World Microsoft 365 Copilot ZIP](https://github.com/robbrechtvanamerongen/business-skills-community/releases/download/v0.2.0/hello-world-m365-copilot-0.2.0.zip) | Installation smoke test for supported Copilot clients |
+| [APM bundle (both skills)](https://github.com/bizsk/business-skills-community/releases/download/v0.2.0/business-skills-community-0.2.0.zip) | Claude Code, GitHub Copilot, OpenAI Codex |
+| [Native multi-skill ZIP](https://github.com/bizsk/business-skills-community/releases/download/v0.2.0/skill.zip) | Clients supporting this native skill ZIP layout; confirm compatibility before importing |
+| [Critical Thinking Microsoft 365 Copilot ZIP](https://github.com/bizsk/business-skills-community/releases/download/v0.2.0/critical-thinking-debate-argumentation-m365-copilot-0.2.0.zip) | Supported Copilot Chat / Copilot Studio skill upload |
+| [Hello World Microsoft 365 Copilot ZIP](https://github.com/bizsk/business-skills-community/releases/download/v0.2.0/hello-world-m365-copilot-0.2.0.zip) | Installation smoke test for supported Copilot clients |
 
-Check the files against the release's [SHA256SUMS](https://github.com/robbrechtvanamerongen/business-skills-community/releases/download/v0.2.0/SHA256SUMS). If you download all four ZIPs into the same directory, run `sha256sum --check SHA256SUMS`. These checksums detect changes; they are not signatures.
+Check the files against the release's [SHA256SUMS](https://github.com/bizsk/business-skills-community/releases/download/v0.2.0/SHA256SUMS). If you download all four ZIPs into the same directory, run `sha256sum --check SHA256SUMS`. These checksums detect changes; they are not signatures.
 
 ## Install an APM bundle
 
@@ -61,14 +61,14 @@ Once installed, explicitly invoke `critical-thinking-debate-argumentation` to ex
 - Isolated APM 0.35.1 installations of both skills for Claude Code, GitHub Copilot and OpenAI Codex.
 - Native ZIP layouts have been checked structurally; independent native-client import and live model behavior acceptance remain open. Installation testing is not proof of learning or decision efficacy.
 
-See the [release notes](https://github.com/robbrechtvanamerongen/business-skills-community/releases/tag/v0.2.0) for exact versions, assets and verification evidence. Do not assume that a client supports the native multi-skill layout solely because the archive validates.
+See the [release notes](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0) for exact versions, assets and verification evidence. Do not assume that a client supports the native multi-skill layout solely because the archive validates.
 
 ## License and scope
 
 Read [Free Community License 1.0](LICENSE.md) before downloading or installing. The Community skills are free for personal and internal business use, including ordinary paid work and internal adaptations, subject to the license terms. Standalone resale, external redistribution and hosted access to the skill as a product require separate permission. This is not an open-source license.
 
-Only the authorized [immutable release notice](https://github.com/robbrechtvanamerongen/business-skills-community/releases/tag/v0.2.0) identifies the exact licensed materials: original skill instructions, accompanying public operational Markdown references (including the embedded interchange schema), minimal interface metadata, package manifests/lock and the installation instructions at the release commit. Private development material, premium products, validation/CI infrastructure and third-party material are outside the grant. External research is cited or linked, not redistributed.
+Only the authorized [immutable release notice](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0) identifies the exact licensed materials: original skill instructions, accompanying public operational Markdown references (including the embedded interchange schema), minimal interface metadata, package manifests/lock and the installation instructions at the release commit. Private development material, premium products, validation/CI infrastructure and third-party material are outside the grant. External research is cited or linked, not redistributed.
 
-This repository distributes reviewed ZIP archives, not editable development sources. A version in a filename alone does not establish formal release authorization. Previous releases remain available in [GitHub Releases](https://github.com/robbrechtvanamerongen/business-skills-community/releases), including [v0.1.0](https://github.com/robbrechtvanamerongen/business-skills-community/releases/tag/v0.1.0).
+This repository distributes reviewed ZIP archives, not editable development sources. A version in a filename alone does not establish formal release authorization. Previous releases remain available in [GitHub Releases](https://github.com/bizsk/business-skills-community/releases), including [v0.1.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.1.0).
 
 Learn more or contact [Robbrecht van Amerongen](https://amerongen.me/) about separate permissions. See the [security policy](SECURITY.md) and [publication process](docs/publication-process.md).
