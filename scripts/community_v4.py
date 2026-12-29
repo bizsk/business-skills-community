@@ -11,7 +11,7 @@ import zipfile
 from pathlib import Path
 
 LICENSE_SHA = "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a"
-REPO = "robbrechtvanamerongen/business-skills-community"
+REPO = "bizsk/business-skills-community"
 MAX_FILE = 256 * 1024
 MAX_MEMBER = 64 * 1024
 MAX_SKILLS = 12
