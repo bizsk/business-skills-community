@@ -6,7 +6,7 @@ credentials or non-public information in Git history as security concerns.
 
 ## Reporting
 
-Use the repository's [private vulnerability reporting form](https://github.com/robbrechtvanamerongen/business-skills-community/security/advisories/new) if enabled. If unavailable, contact the repository owner privately through an established channel. Do not post sensitive details, credentials, or exploit payloads in public issues or pull requests.
+Use the repository's [private vulnerability reporting form](https://github.com/bizsk/business-skills-community/security/advisories/new) if enabled. If unavailable, contact the repository owner privately through an established channel. Do not post sensitive details, credentials, or exploit payloads in public issues or pull requests.
 
 Report the affected path, version or commit, impact, and a minimal safe
 reproduction. Do not test against other users' accounts or installations.
