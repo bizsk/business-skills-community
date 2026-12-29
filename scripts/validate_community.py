@@ -152,8 +152,16 @@ def validate(entries):
     """Entries map tracked paths to (Git mode, blob bytes). Return safe errors."""
     errors = []
     try:
-        # Preserve frozen schema-3 checks; dispatch only exact schema 4.
-        if json.loads(entries[POLICY][1], object_pairs_hook=unique_pairs).get("schema") == 4:
+        # Preserve schema-3 and schema-4, and dispatch the exact hybrid format.
+        schema = json.loads(entries[POLICY][1], object_pairs_hook=unique_pairs).get("schema")
+        if type(schema) is int and schema == 5:
+            from community_v5 import validate_snapshot
+            hybrid_infra = INFRA | {"scripts/community_v5.py", "tests/test_community_v5.py"}
+            for path in hybrid_infra:
+                if path in entries:
+                    scan_text(entries[path][1], errors)
+            return errors + validate_snapshot(entries, hybrid_infra)
+        if schema == 4:
             from community_v4 import validate_snapshot
             for path in INFRA:
                 if path in entries:

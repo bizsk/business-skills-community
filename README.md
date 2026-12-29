@@ -2,7 +2,7 @@
 
 Practical AI agent skills for everyday professional work. Use them to challenge assumptions, evaluate evidence, build stronger arguments and practise reasoning with your AI assistant.
 
-The Community collection is free for personal and internal business use under the [Free Community License 1.0](LICENSE.md). Download the reviewed, versioned skill packages below, rather than cloning this repository to install them.
+The Community collection is free for personal and internal business use under the [Free Community License 1.0](LICENSE.md). Download the reviewed, versioned skill packages below. The repository also contains generated runtime files for a proposed direct-installation route; until that route has been verified and a release authorized, use the published ZIPs.
 
 **[Download the current collection — Community v0.2.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0)** · Published 24 December 2026.
 
@@ -63,12 +63,18 @@ Once installed, explicitly invoke `critical-thinking-debate-argumentation` to ex
 
 See the [release notes](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0) for exact versions, assets and verification evidence. Do not assume that a client supports the native multi-skill layout solely because the archive validates.
 
+## Direct-installation format
+
+This repository's generated runtime layout contains the same two Community skills as the published v0.2.0 archives, plus a dependency-free collection manifest. The proposed distribution-only collection version is 0.2.1; this does not change either skill version.
+
+The loose files are checked against the archive members and the frozen prior release. Use the existing immutable ZIP release as the supported fallback. Direct remote APM resolution, public Skills.sh discovery, native imports and live model behavior require separate verification. A branch, manifest or successful validator is not a release or evidence of platform compatibility.
+
 ## License and scope
 
 Read [Free Community License 1.0](LICENSE.md) before downloading or installing. The Community skills are free for personal and internal business use, including ordinary paid work and internal adaptations, subject to the license terms. Standalone resale, external redistribution and hosted access to the skill as a product require separate permission. This is not an open-source license.
 
 Only the authorized [immutable release notice](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0) identifies the exact licensed materials: original skill instructions, accompanying public operational Markdown references (including the embedded interchange schema), minimal interface metadata, package manifests/lock and the installation instructions at the release commit. Private development material, premium products, validation/CI infrastructure and third-party material are outside the grant. External research is cited or linked, not redistributed.
 
-This repository distributes reviewed ZIP archives, not editable development sources. A version in a filename alone does not establish formal release authorization. Previous releases remain available in [GitHub Releases](https://github.com/bizsk/business-skills-community/releases), including [v0.1.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.1.0).
+This repository distributes reviewed ZIP archives and a generated runtime-only layout, not canonical development sources. A version in a filename alone does not establish formal release authorization. Previous releases remain available in [GitHub Releases](https://github.com/bizsk/business-skills-community/releases), including [v0.1.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.1.0).
 
 Learn more or contact [Robbrecht van Amerongen](https://amerongen.me/) about separate permissions. See the [security policy](SECURITY.md) and [publication process](docs/publication-process.md).
