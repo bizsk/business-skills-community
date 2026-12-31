@@ -156,7 +156,8 @@ def validate(entries):
         schema = json.loads(entries[POLICY][1], object_pairs_hook=unique_pairs).get("schema")
         if type(schema) is int and schema == 5:
             from community_v5 import validate_snapshot
-            hybrid_infra = INFRA | {"scripts/community_v5.py", "tests/test_community_v5.py"}
+            hybrid_infra = INFRA | {"scripts/community_v5.py", "tests/test_community_v5.py",
+                                   "docs/install-and-use-skills.md"}
             for path in hybrid_infra:
                 if path in entries:
                     scan_text(entries[path][1], errors)
