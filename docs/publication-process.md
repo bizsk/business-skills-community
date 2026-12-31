@@ -64,3 +64,10 @@ release descriptor and immutable release approval remain mandatory. The
 runtime layout does not grant new redistribution or resale rights; only the
 authorized release notice identifies licensed materials. Do not claim a public
 Skills.sh listing merely from a local CLI test.
+
+
+## Hybrid schema 6 (proposed collection 0.3.0)
+
+Schema 6 retains the exact two previously distributed skill versions and adds Content Featured Image 1.1.1, pinned to five reviewed runtime instruction/metadata members. It requires the complete three-skill inventory digest independently of the allowlist and 35 loose paths including the manifest and three identical skill licenses. It uses the unchanged v4 archive validation and byte-for-byte equivalence between loose files and the APM ZIP. Schema 5 remains frozen to the two-skill 0.2.1 inventory. No prior tag or release asset is modified.
+
+Versioned assets comprise one APM ZIP, one native multi-skill ZIP, three M365 ZIPs, the checksum receipt and the existing license (seven assets). Exact-commit anonymous download additionally checks all loose files. Use an independently reviewed, clean exact checkout for validation and deployment; validating the staged index does not authorize different working-tree bytes. Review UI metadata separately where installation does not deploy it. New format/content requires exact-snapshot owner approval before any public upload, separate merge and release approvals, and actual installation evidence. No new release or license grant is implied by candidate files.

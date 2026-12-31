@@ -32,6 +32,9 @@ jobs:
           if python3 -c 'import json; import sys; sys.exit(json.load(open(".github/publication-allowlist.json"))["schema"] != 5)'; then
             python3 -m unittest discover -s tests -p test_community_v5.py -v
           fi
+          if python3 -c 'import json; import sys; sys.exit(json.load(open(".github/publication-allowlist.json"))["schema"] != 6)'; then
+            python3 -m unittest discover -s tests -p test_community_v6.py -v
+          fi
           if python3 -c 'import json; import sys; sys.exit(json.load(open(".github/publication-allowlist.json"))["schema"] != 3)'; then
             python3 -m unittest discover -s tests -p test_validate_community.py -v
           fi
