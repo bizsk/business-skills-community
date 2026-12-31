@@ -1,16 +1,17 @@
 # Business Skills Community
 
-Practical AI agent skills for everyday professional work. Use them to challenge assumptions, evaluate evidence, build stronger arguments and practise reasoning with your AI assistant.
+Practical AI agent skills for everyday professional work. Use them to challenge assumptions, evaluate evidence, build stronger arguments, practise reasoning and develop credible editorial images with your AI assistant.
 
 The Community collection is free for personal and internal business use under the [Free Community License 1.0](LICENSE.md). Download the reviewed, versioned skill packages below. The repository also contains generated runtime files for a proposed direct-installation route; until that route has been verified and a release authorized, use the published ZIPs.
 
 **[Download the current collection — Community v0.2.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0)** · Published 24 December 2026.
 
-## Skills included
+## Skills included in the proposed 0.3.0 collection
 
 | Skill | Version | What it helps you do |
 | --- | --- | --- |
 | **Critical Thinking, Debate & Argumentation** | 0.2.0 | Frame the right problem, test assumptions and competing explanations, evaluate logic and evidence, construct arguments, debate alternatives and make better-informed decisions under uncertainty. Includes interactive critical-thinking training. |
+| **Content Featured Image** | 1.2.0 | Develop, prompt, generate and review credible, article-specific editorial covers; nine photographic styles and independent region selection, with physical-plausibility and exact-asset checks. |
 | **Hello World** | 0.1.0 | A small installation and invocation test to help verify that a client can discover and use a skill. |
 
 ### Try Critical Thinking
@@ -27,6 +28,18 @@ Other ways to use the skill:
 - Practise critical thinking through interactive exercises and feedback.
 
 The skill is advisory. It supports human reasoning rather than replacing professional judgment or making decisions on your behalf.
+
+### Try Content Featured Image
+
+Ask your AI assistant to use `content-featured-image` on an article or substantive summary. For example:
+
+> Write an image prompt for an article about preventive maintenance. A technician checks an asset while a colleague records a finding. Make it look like a natural everyday phone photo, without posing or studio lighting.
+
+Choose concepts, a copyable prompt, image generation or review of an existing asset. Natural Editorial is the default. Choose also Documentary Realism, Everyday Smartphone Capture, environmental portrait, glamour/fashion, sober synthetic conflict reportage, architecture, product/still life or cinematic photography. Select region independently (European context by default); do not infer a real location, identity or event. Non-photographic illustration remains available. It checks actor/action/target, motivated gestures, functional-object orientation, completeness of paired items, mirror geometry, lighting, framing and thumbnail legibility. A generated photograph is an illustration, not proof of an actual site or event. Review or prompt requests do not authorize a new image.
+
+Runtime documentation: [skill instructions](skills/content-featured-image/SKILL.md), [art direction](skills/content-featured-image/references/art-direction-and-generation.md), [natural photography](skills/content-featured-image/references/natural-photography.md), [photographic styles and regional context](skills/content-featured-image/references/photographic-styles-and-region.md), [visual evaluation](skills/content-featured-image/references/visual-evaluation.md). No guarantee of photographic origin, exact optical certification or independent native-client acceptance is made.
+
+The 0.3.0 snapshot is a proposed collection until the separate immutable release is published. The existing immutable v0.2.0 remains the supported download until then.
 
 ## Download and install
 
@@ -65,9 +78,9 @@ See the [release notes](https://github.com/bizsk/business-skills-community/relea
 
 ## Direct-installation format
 
-This repository's generated runtime layout contains the same two Community skills as the published v0.2.0 archives, plus a dependency-free collection manifest. The proposed distribution-only collection version is 0.2.1; this does not change either skill version.
+This repository's proposed hybrid 0.3.0 runtime layout retains the two skills from the published v0.2.0 archives and adds Content Featured Image 1.2.0, with a dependency-free collection manifest. The two retained skill versions are unchanged.
 
-The loose files are checked against the archive members and the frozen prior release. Use the existing immutable ZIP release as the supported fallback. Direct remote APM resolution, public Skills.sh discovery, native imports and live model behavior require separate verification. A branch, manifest or successful validator is not a release or evidence of platform compatibility.
+The loose files are checked byte-for-byte against the archive members and the frozen three-skill inventory. Use the existing immutable ZIP release as the supported fallback. Direct remote APM resolution, public Skills.sh discovery, native imports and live model behavior require separate verification. A branch, manifest or successful validator is not a release or evidence of platform compatibility.
 
 ## License and scope
 

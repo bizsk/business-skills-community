@@ -212,7 +212,7 @@ def validate_snapshot(entries, infrastructure):
 
 def archive_paths(root):
     policy = read_json((root / POLICY).read_bytes())
-    if policy["schema"] in (4, 5):
+    if policy["schema"] in (4, 5, 6):
         return sorted(inventory(policy["skills"], policy["version"]))
     if policy["schema"] == 3:
         return ["dist/business-skills-community-0.1.0.zip",
@@ -229,9 +229,9 @@ def anonymous_download(root, commit, version, destination):
     home.mkdir()
     paths = [*archive_paths(root), RECEIPT, "LICENSE.md"]
     # Loose files are fetched only by exact Git commit, not release-asset URL.
-    # A release still has the same six assets; the manifest is on Git.
+    # Release assets are the version-specific archives, checksum receipt and license; the manifest is on Git.
     policy = read_json((root / POLICY).read_bytes())
-    if version is None and policy["schema"] == 5:
+    if version is None and policy["schema"] in (5, 6):
         paths.extend(sorted(policy["loose"]))
     for path in paths:
         if version:
