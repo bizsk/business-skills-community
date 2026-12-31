@@ -30,6 +30,8 @@ The skill is advisory. It supports human reasoning rather than replacing profess
 
 ## Download and install
 
+See the [platform installation and usage guide](docs/install-and-use-skills.md) for ChatGPT, Claude, Microsoft Copilot, Mistral Vibe, Google Gemini and local development clients. It distinguishes vendor-documented features from tested Community installs.
+
 Use the attached assets from the [immutable Community v0.2.0 release](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0), not GitHub's automatically generated source archives.
 
 | Package | Intended client |
