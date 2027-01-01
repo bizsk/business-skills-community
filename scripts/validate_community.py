@@ -157,14 +157,16 @@ def validate(entries):
         if type(schema) is int and schema == 6:
             from community_v6 import validate_snapshot
             hybrid_infra = INFRA | {"scripts/community_v5.py", "tests/test_community_v5.py",
-                                    "scripts/community_v6.py", "tests/test_community_v6.py"}
+                                    "scripts/community_v6.py", "tests/test_community_v6.py",
+                                    "docs/install-and-use-skills.md"}
             for path in hybrid_infra:
                 if path in entries:
                     scan_text(entries[path][1], errors)
             return errors + validate_snapshot(entries, hybrid_infra)
         if type(schema) is int and schema == 5:
             from community_v5 import validate_snapshot
-            hybrid_infra = INFRA | {"scripts/community_v5.py", "tests/test_community_v5.py"}
+            hybrid_infra = INFRA | {"scripts/community_v5.py", "tests/test_community_v5.py",
+                                   "docs/install-and-use-skills.md"}
             for path in hybrid_infra:
                 if path in entries:
                     scan_text(entries[path][1], errors)

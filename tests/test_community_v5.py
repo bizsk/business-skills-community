@@ -103,6 +103,18 @@ class HybridTests(unittest.TestCase):
         self.refresh()
         self.fail()
 
+    def test_missing_user_guide(self):
+        del self.entries["docs/install-and-use-skills.md"]
+        self.fail()
+
+    def test_extra_documentation_not_allowlisted(self):
+        self.put("docs/private.md", b"unapproved")
+        self.fail()
+
+    def test_guide_rejects_control_character(self):
+        self.put("docs/install-and-use-skills.md", b"invalid\x00")
+        self.fail()
+
     def test_unrecognized_infrastructure(self):
         self.put("private.md", b"fixture")
         self.fail()
