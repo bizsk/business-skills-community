@@ -1,6 +1,6 @@
 name: business-skills-community
-version: 0.2.1
-description: Free-to-use critical thinking and reasoning skills for professional work.
+version: 0.3.0
+description: Free-to-use critical thinking, editorial image and reasoning skills for professional work.
 author: Robbrecht van Amerongen
 license: Free Community License 1.0
 dependencies:

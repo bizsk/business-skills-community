@@ -1,9 +1,16 @@
 {
   "archives": {
-    "dist/business-skills-community-0.2.1.zip": {
+    "dist/business-skills-community-0.3.0.zip": {
       "members": {
-        "apm.lock.yaml": "a075d3d544ca11d696164e266ae5306393b7288d6bf048f6342786196fed81d6",
-        "plugin.json": "4a0870b31271ea1dd9213b7c10623f5ae4cb6cffeeeebf66186e04c00436176a",
+        "apm.lock.yaml": "894b9a89345e30a324b3439bcbc93feb3e9ec8757d1c540fb1b0ccfbf1ac634e",
+        "plugin.json": "9ea4466dd2cb39ef608da18ae2b7a83edd05edac0c617c336d49e04615acf1bc",
+        "skills/content-featured-image/LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
+        "skills/content-featured-image/SKILL.md": "e5fb97714aa6f97a5a9e1193a2327a8560e204ffccc902443335645e4834d07e",
+        "skills/content-featured-image/agents/openai.yaml": "cf0dc2510da822f93f68ce53c0e5a9ec2ba2b7c1bf593be3ce95792bc645f2b7",
+        "skills/content-featured-image/references/art-direction-and-generation.md": "79ac4bc9a1fd8ad2d531e155e2b44bc05ee87e65724f42a589b753ee959938f5",
+        "skills/content-featured-image/references/natural-photography.md": "19dea2225a4643c3fb7f47f878d59bc37d614a1dafb82fc35b536988d5cbfa3d",
+        "skills/content-featured-image/references/photographic-styles-and-region.md": "dd2a9e56116251c86284334a459be3c20aaef310512e8c9a17305a8fc9a70369",
+        "skills/content-featured-image/references/visual-evaluation.md": "506775d7d9c9b3108ebf8c6030d19f9029882e4338692cb6802af3698cc99add",
         "skills/critical-thinking-debate-argumentation/LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
         "skills/critical-thinking-debate-argumentation/SKILL.md": "82df7cdd85ed85cc4cfacda475698c8950f8c482d98ab4b170846c4f874c2571",
         "skills/critical-thinking-debate-argumentation/agents/openai.yaml": "724586cc8acbb30df83b8bb419e0c3e9c9de399770790ac9e05a663c7cd52d39",
@@ -33,9 +40,20 @@
         "skills/hello-world/SKILL.md": "85baa54ef0ed08f732463e917909ca84256bb8dd08966f89f569d27f217f38c4",
         "skills/hello-world/agents/openai.yaml": "5fe41dd8d3d5769c81c324ebbc609c897954624ae4040598b703780ee5a9059a"
       },
-      "sha256": "12f72a92809f811e0c03e51b27a135237c5be90c5afaeb955bae33d0b32d5107"
+      "sha256": "a42c7a6cfc5c93cf2c1f741f46db5cf36547d32cee378301c964052c78839f8f"
     },
-    "dist/critical-thinking-debate-argumentation-m365-copilot-0.2.1.zip": {
+    "dist/content-featured-image-m365-copilot-0.3.0.zip": {
+      "members": {
+        "LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
+        "SKILL.md": "e5fb97714aa6f97a5a9e1193a2327a8560e204ffccc902443335645e4834d07e",
+        "references/art-direction-and-generation.md": "79ac4bc9a1fd8ad2d531e155e2b44bc05ee87e65724f42a589b753ee959938f5",
+        "references/natural-photography.md": "19dea2225a4643c3fb7f47f878d59bc37d614a1dafb82fc35b536988d5cbfa3d",
+        "references/photographic-styles-and-region.md": "dd2a9e56116251c86284334a459be3c20aaef310512e8c9a17305a8fc9a70369",
+        "references/visual-evaluation.md": "506775d7d9c9b3108ebf8c6030d19f9029882e4338692cb6802af3698cc99add"
+      },
+      "sha256": "5410c67b2fbda9f68d3a518b38d4b6f8ee82afdc66210b8a8fc3bec13aaf396c"
+    },
+    "dist/critical-thinking-debate-argumentation-m365-copilot-0.3.0.zip": {
       "members": {
         "LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
         "SKILL.md": "82df7cdd85ed85cc4cfacda475698c8950f8c482d98ab4b170846c4f874c2571",
@@ -64,7 +82,7 @@
       },
       "sha256": "f95718c65207d6d2611c9f11040898b02c288bca5dbcbf834e0dd70d22d28d51"
     },
-    "dist/hello-world-m365-copilot-0.2.1.zip": {
+    "dist/hello-world-m365-copilot-0.3.0.zip": {
       "members": {
         "LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
         "SKILL.md": "85baa54ef0ed08f732463e917909ca84256bb8dd08966f89f569d27f217f38c4"
@@ -73,6 +91,13 @@
     },
     "dist/skill.zip": {
       "members": {
+        "content-featured-image/LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
+        "content-featured-image/SKILL.md": "e5fb97714aa6f97a5a9e1193a2327a8560e204ffccc902443335645e4834d07e",
+        "content-featured-image/agents/openai.yaml": "cf0dc2510da822f93f68ce53c0e5a9ec2ba2b7c1bf593be3ce95792bc645f2b7",
+        "content-featured-image/references/art-direction-and-generation.md": "79ac4bc9a1fd8ad2d531e155e2b44bc05ee87e65724f42a589b753ee959938f5",
+        "content-featured-image/references/natural-photography.md": "19dea2225a4643c3fb7f47f878d59bc37d614a1dafb82fc35b536988d5cbfa3d",
+        "content-featured-image/references/photographic-styles-and-region.md": "dd2a9e56116251c86284334a459be3c20aaef310512e8c9a17305a8fc9a70369",
+        "content-featured-image/references/visual-evaluation.md": "506775d7d9c9b3108ebf8c6030d19f9029882e4338692cb6802af3698cc99add",
         "critical-thinking-debate-argumentation/LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
         "critical-thinking-debate-argumentation/SKILL.md": "82df7cdd85ed85cc4cfacda475698c8950f8c482d98ab4b170846c4f874c2571",
         "critical-thinking-debate-argumentation/agents/openai.yaml": "724586cc8acbb30df83b8bb419e0c3e9c9de399770790ac9e05a663c7cd52d39",
@@ -102,12 +127,19 @@
         "hello-world/SKILL.md": "85baa54ef0ed08f732463e917909ca84256bb8dd08966f89f569d27f217f38c4",
         "hello-world/agents/openai.yaml": "5fe41dd8d3d5769c81c324ebbc609c897954624ae4040598b703780ee5a9059a"
       },
-      "sha256": "8441cfaa946464996e5fa8d1d6daf76235f0d522950b1a5070fa6f318ea4d0e8"
+      "sha256": "2fde620b25f94834693cebf62facd351043b0853bfa24e5c4acff98cea193627"
     }
   },
   "license_sha256": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
   "loose": {
-    "apm.yml": "c2f4e531e57a722cd1b096c27e58f6f07a700d6514b25befcc9b8a4a562e5349",
+    "apm.yml": "65522e4b41222ea83f02586883052326b155d1db1fa9d971c3ae3f61adf79a06",
+    "skills/content-featured-image/LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
+    "skills/content-featured-image/SKILL.md": "e5fb97714aa6f97a5a9e1193a2327a8560e204ffccc902443335645e4834d07e",
+    "skills/content-featured-image/agents/openai.yaml": "cf0dc2510da822f93f68ce53c0e5a9ec2ba2b7c1bf593be3ce95792bc645f2b7",
+    "skills/content-featured-image/references/art-direction-and-generation.md": "79ac4bc9a1fd8ad2d531e155e2b44bc05ee87e65724f42a589b753ee959938f5",
+    "skills/content-featured-image/references/natural-photography.md": "19dea2225a4643c3fb7f47f878d59bc37d614a1dafb82fc35b536988d5cbfa3d",
+    "skills/content-featured-image/references/photographic-styles-and-region.md": "dd2a9e56116251c86284334a459be3c20aaef310512e8c9a17305a8fc9a70369",
+    "skills/content-featured-image/references/visual-evaluation.md": "506775d7d9c9b3108ebf8c6030d19f9029882e4338692cb6802af3698cc99add",
     "skills/critical-thinking-debate-argumentation/LICENSE.md": "ea310ff98930b7945e5936b4d1cb210d8266139023e25371e4c88b185ec6180a",
     "skills/critical-thinking-debate-argumentation/SKILL.md": "82df7cdd85ed85cc4cfacda475698c8950f8c482d98ab4b170846c4f874c2571",
     "skills/critical-thinking-debate-argumentation/agents/openai.yaml": "724586cc8acbb30df83b8bb419e0c3e9c9de399770790ac9e05a663c7cd52d39",
@@ -137,8 +169,19 @@
     "skills/hello-world/SKILL.md": "85baa54ef0ed08f732463e917909ca84256bb8dd08966f89f569d27f217f38c4",
     "skills/hello-world/agents/openai.yaml": "5fe41dd8d3d5769c81c324ebbc609c897954624ae4040598b703780ee5a9059a"
   },
-  "schema": 5,
+  "schema": 6,
   "skills": {
+    "content-featured-image": {
+      "files": {
+        "SKILL.md": "e5fb97714aa6f97a5a9e1193a2327a8560e204ffccc902443335645e4834d07e",
+        "agents/openai.yaml": "cf0dc2510da822f93f68ce53c0e5a9ec2ba2b7c1bf593be3ce95792bc645f2b7",
+        "references/art-direction-and-generation.md": "79ac4bc9a1fd8ad2d531e155e2b44bc05ee87e65724f42a589b753ee959938f5",
+        "references/natural-photography.md": "19dea2225a4643c3fb7f47f878d59bc37d614a1dafb82fc35b536988d5cbfa3d",
+        "references/photographic-styles-and-region.md": "dd2a9e56116251c86284334a459be3c20aaef310512e8c9a17305a8fc9a70369",
+        "references/visual-evaluation.md": "506775d7d9c9b3108ebf8c6030d19f9029882e4338692cb6802af3698cc99add"
+      },
+      "version": "1.2.0"
+    },
     "critical-thinking-debate-argumentation": {
       "files": {
         "SKILL.md": "82df7cdd85ed85cc4cfacda475698c8950f8c482d98ab4b170846c4f874c2571",
@@ -176,5 +219,5 @@
       "version": "0.1.0"
     }
   },
-  "version": "0.2.1"
+  "version": "0.3.0"
 }
