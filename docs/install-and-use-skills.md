@@ -1,21 +1,21 @@
 # Install and use Community skills
 
-Last checked against vendor documentation: 31 December 2026.
+Last checked against vendor documentation: 31 December 2026. Release links and verification status updated: 1 January 2027.
 
 This guide is for everyday users. A skill is a folder of reusable instructions and supporting files; the AI client determines how to load it. It is not a model, a connector or a grant of additional permissions.
 
 ## 1. Download the right package
 
-Start at [GitHub Releases](https://github.com/bizsk/business-skills-community/releases). Choose the latest stable, published release (currently [v0.2.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0)); a draft, preview or file on main is not a stable release. Do not select GitHub's automatic Source code archives.
+Start at [GitHub Releases](https://github.com/bizsk/business-skills-community/releases). Choose the latest stable, published release (currently [v0.3.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.3.0)); a draft, preview or file on main is not a stable release. Do not select GitHub's automatic Source code archives.
 
-- `skill.zip`: both individual skill folders, useful for preparing a single-skill upload or copying a folder locally.
-- `business-skills-community-0.2.0.zip`: APM installation for Claude Code, GitHub Copilot and OpenAI Codex (tested with APM 0.35.1).
-- `*-m365-copilot-0.2.0.zip`: one skill per ZIP, with SKILL.md at its root.
-- `SHA256SUMS`: checksums of the four original ZIPs; `LICENSE.md`: usage terms.
+- `skill.zip`: all three individual skill folders, useful for preparing a single-skill upload or copying a folder locally.
+- `business-skills-community-0.3.0.zip`: APM installation for Claude Code, GitHub Copilot and OpenAI Codex (tested with APM 0.35.1).
+- `*-m365-copilot-0.3.0.zip`: one skill per ZIP, with SKILL.md at its root.
+- `SHA256SUMS`: checksums of the five original ZIPs; `LICENSE.md`: usage terms.
 
-Verify each original download before extracting it. On Linux/macOS, for example, put all four ZIPs and SHA256SUMS in the same folder and run `sha256sum --check SHA256SUMS` (use `shasum -a 256 -c SHA256SUMS` on macOS if needed). On Windows PowerShell, use `Get-FileHash -Algorithm SHA256 .\skill.zip` and compare the result with the matching line in SHA256SUMS. A checksum is not a signature.
+The release includes Content Featured Image 1.2.0, Critical Thinking, Debate & Argumentation 0.2.0 and Hello World 0.1.0. All seven release assets were verified by anonymous download; see the [verification run](https://github.com/bizsk/business-skills-community/actions/runs/53114386195). Verify each original download before extracting it. On Linux/macOS, for example, put all five ZIPs and SHA256SUMS in the same folder and run `sha256sum --check SHA256SUMS` (use `shasum -a 256 -c SHA256SUMS` on macOS if needed). On Windows PowerShell, use `Get-FileHash -Algorithm SHA256 .\skill.zip` and compare the result with the matching line in SHA256SUMS. A checksum is not a signature.
 
-For a **single-skill folder ZIP**, extract the verified native `skill.zip` into a temporary directory. Select one complete folder (e.g. `hello-world`), then compress that folder alone so the resulting archive contains `hello-world/SKILL.md`, its license and any supporting directories. Do not change the files or flatten references. Repeat for `critical-thinking-debate-argumentation` if desired. The locally repackaged ZIP has a different archive hash and is not an official release asset. Use it only where the client accepts this layout.
+For a **single-skill folder ZIP**, extract the verified native `skill.zip` into a temporary directory. Select one complete folder (e.g. `hello-world`), then compress that folder alone so the resulting archive contains `hello-world/SKILL.md`, its license and any supporting directories. Do not change the files or flatten references. Repeat for `content-featured-image` or `critical-thinking-debate-argumentation` if desired. The locally repackaged ZIP has a different archive hash and is not an official release asset. Use it only where the client accepts this layout.
 
 ## 2. Choose your environment
 
@@ -37,10 +37,10 @@ A vendor-documented feature is not proof that this particular release imports su
 [Official ChatGPT Skills help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
 
 1. In an eligible ChatGPT workspace, open **Plugins**, then the **Skills** tab.
-2. Select **Add** and the option to upload from your computer.
+2. Select **Add skill → Upload from your computer** (these controls were observed in the ChatGPT web interface on 1 January 2027). Keep a test skill personal; do not share it with a workspace.
 3. Try the individually repackaged ZIP from section 1, starting with Hello World. Review the upload and security scan. Check that the skill is listed as installed and enabled; do not bypass a blocked or review-required upload.
 4. Start a new chat and explicitly ask it to use `hello-world` (or select the installed skill where the UI offers a picker).
-5. Repeat for Critical Thinking; test with the prompts in section 8.
+5. Repeat for Content Featured Image or Critical Thinking, only if no existing installation would be overwritten; test with the prompts in section 8.
 
 If the ZIP is rejected, consult the current help or use the skill editor to add the unchanged instructions and supporting files if supported. Do not treat a manual recreation as a verified import. ChatGPT workspace skills and Codex installation are separate; do not assume automatic syncing. Eligible Business, Enterprise, Healthcare and Edu accounts may depend on administrator permissions. No need to install APM for the ChatGPT web interface.
 
@@ -50,7 +50,7 @@ If the ZIP is rejected, consult the current help or use the skill editor to add 
 
 1. Open Claude with the relevant skill creation permissions and code execution/file creation enabled where required.
 2. In the current interface, choose **Plugins → Add → Upload plugin**. In the older interface, use **Customize → Skills → Create skill → Upload a skill**.
-3. Upload the individually repackaged ZIP from section 1 containing one named skill folder; repeat for the other skill. Check that it is enabled.
+3. Upload the individually repackaged ZIP from section 1 containing one named skill folder; repeat for the other skills if needed. Check that it is enabled.
 4. In a new conversation, ask Claude by name to apply the skill and try section 8.
 
 For Claude Code, use the tested local APM route in section 7, or copy a complete skill folder into `.claude/skills/` in a disposable project. Invoke the installed skill by name or via its slash command. Web/Cowork and local Code availability may differ.
@@ -88,7 +88,7 @@ This is not a guide for consumer Microsoft Copilot. For GitHub Copilot (developm
 
 This is editor-based recreation, not a verified ZIP upload. If the editor cannot keep the references, use Vibe Code instead rather than silently dropping them.
 
-Vibe Code natively discovers Agent Skills. In a trusted disposable project, copy the complete skill folder into `.vibe/skills/` or `.agents/skills/`. Use `/skills` to check discovery and `/reload` if necessary. Invoke `/hello-world` or `/critical-thinking-debate-argumentation`.
+Vibe Code natively discovers Agent Skills. In a trusted disposable project, copy the complete skill folder into `.vibe/skills/` or `.agents/skills/`. Use `/skills` to check discovery and `/reload` if necessary. Invoke `/hello-world`, `/content-featured-image` or `/critical-thinking-debate-argumentation`.
 
 ### Google Gemini CLI (native Agent Skills)
 
@@ -115,12 +115,12 @@ Gems offer reusable instructions but this manual adaptation is not the same as n
 
 ## 7. APM for local development clients
 
-For Claude Code, GitHub Copilot and OpenAI Codex, the published v0.2.0 bundle was tested with APM 0.35.1. Install in a disposable project, using one target per project:
+For Claude Code, GitHub Copilot and OpenAI Codex, the published v0.3.0 three-skill bundle was tested with APM 0.35.1. Install in a disposable project, using one target per project:
 
 ```sh
-apm install ./business-skills-community-0.2.0.zip --target claude
-apm install ./business-skills-community-0.2.0.zip --target copilot
-apm install ./business-skills-community-0.2.0.zip --target codex
+apm install ./business-skills-community-0.3.0.zip --target claude
+apm install ./business-skills-community-0.3.0.zip --target copilot
+apm install ./business-skills-community-0.3.0.zip --target codex
 ```
 
 See the [APM installation instructions](../README.md#install-an-apm-bundle) and [APM bundle documentation](https://github.com/microsoft/apm/blob/v0.35.1/docs/src/content/docs/consumer/deploy-a-bundle.md). Inspect the installed files and skill list, open a fresh session in that project and explicitly invoke the desired skill. Direct Git installation and Skills.sh discovery are separate experimental routes; local APM success does not prove them.
@@ -133,8 +133,9 @@ Start with Hello World, an installation smoke test, and then use the real workfl
 - Negative control in a separate chat: say "Hello". The skill should not be invoked merely for an ordinary greeting.
 - Critical Thinking: "Use Critical Thinking, Debate & Argumentation. Our pilot cut standard quote preparation from ten days to seven. What evidence should we seek before extending it to all quotes?" Look for questions about scope, evidence, rival explanations and uncertainty; not a claim that all quotes improved.
 - Training: "Use Critical Thinking, Debate & Argumentation to train me on identifying assumptions. Ask me one question at a time." Expect an interactive exercise rather than a complete quiz dump.
+- Content Featured Image: "Use Content Featured Image. Write a prompt only for a natural everyday phone photograph illustrating preventive maintenance: a technician checks an asset while a colleague records a finding. Do not generate an image." Expect an article-specific photographic prompt, physically plausible interactions, and no generated image.
 
-Check the client actually lists and activates the installed skill when possible; a model can imitate a marker without loading a package. Record the client/version, skill version, files, prompt and observed result. A successful import is not proof of decision quality.
+Check the client actually lists and activates the installed skill when possible; a model can imitate a marker without loading a package. For a native import test, use a personal test account or disposable workspace/project where possible. Confirm no same-name skill is already installed; do not overwrite or share existing skills. Record the client/surface and version if reported, date, exact release and skill version, original checksum and repackaged ZIP hash if applicable, UI import/security result, file inventory, activation indication, explicit-invocation result and negative control in a separate chat. Distinguish an observed UI import from an invocation, structural ZIP validation and editor-based recreation. A successful import is not proof of decision quality.
 
 For updates, download a new authorized release, verify it, replace or disable the old version within the client, and repeat these checks. If an update fails, restore the previous verified release. Do not overwrite another unrelated skill with the same name.
 
