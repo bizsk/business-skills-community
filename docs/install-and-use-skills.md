@@ -4,6 +4,46 @@ Last checked against vendor documentation: 31 December 2026. Release links and v
 
 This guide is for everyday users. A skill is a folder of reusable instructions and supporting files; the AI client determines how to load it. It is not a model, a connector or a grant of additional permissions.
 
+## Skill catalogue and demonstrations
+
+Community v0.3.0, published 1 January 2027, includes three skills by Robbrecht van Amerongen. Start with the one that matches your task. All downloads come from the [immutable release](https://github.com/bizsk/business-skills-community/releases/tag/v0.3.0); [latest stable release](https://github.com/bizsk/business-skills-community/releases/latest) is the entry point for future versions. Read the [licence](../LICENSE.md) and follow [the platform installation instructions](#1-download-the-right-package). All examples below are fictional practice prompts, not published model-performance evidence.
+
+### Critical Thinking, Debate & Argumentation
+
+**Version 0.2.0.** For team leaders, advisers, architects and professionals reviewing decisions. Frame the problem, challenge assumptions, evaluate evidence, compare alternatives, develop counterarguments or request interactive reasoning practice. The skill is advisory; it cannot establish that supplied facts are true or make decisions on your behalf.
+
+**Demonstration: would you expand this AI pilot?** With the skill installed, use the same model in a fresh conversation:
+
+> Use Critical Thinking, Debate & Argumentation. Our AI pilot reduced average quotation preparation time from ten days historically to seven days. Should we expand the pilot? Give a recommendation, assumptions and evidence still needed.
+
+Then add:
+
+> The pilot contained only standard quotations, whereas the historical group also included customised quotations. Reassess your recommendation. What would you compare before deciding?
+
+Look for recognition of selection bias, a revised recommendation where justified, and proposed comparisons of like-for-like quotations, including quality and cost. Repeat without the skill in a fresh session with the same model, and compare the two original answers; retain any equal or worse result. This exercise cannot establish general effectiveness. A second use case is interactive training: ask for one question at a time about identifying assumptions.
+
+### Content Featured Image
+
+**Version 1.2.0.** For authors, editors and marketing professionals who want a visual that communicates the article’s argument. Choose concepts, a copyable prompt, image generation where available, or review of an existing asset. Natural Editorial is the default. Choose also Documentary Realism, Everyday Smartphone Capture, environmental portrait, glamour/fashion, sober synthetic conflict reportage, architecture, product/still life or cinematic photography. Select region independently (European context by default); do not infer a real location, identity or event. Non-photographic illustration remains available.
+
+**Demonstration: preventive maintenance, without posed stock photography.** With the skill installed, ask:
+
+> Use Content Featured Image. Write an image prompt only for an article about preventive maintenance. A technician identifies a small defect while a colleague records a finding. Make it look like a natural everyday phone photo in a credible European industrial environment, without posing or studio lighting. Do not generate an image.
+
+Look for an article-specific scene, motivated gestures, functional-object orientation, completeness of paired items, mirror geometry where relevant, believable lighting and a clear focal point at thumbnail size. A generated photograph is an illustration, not proof of an actual site or event. Review or prompt requests do not authorize a new image. No guarantee of photographic origin, exact optical certification or independent native-client acceptance is made.
+
+Runtime documentation: [skill instructions](../skills/content-featured-image/SKILL.md), [art direction](../skills/content-featured-image/references/art-direction-and-generation.md), [natural photography](../skills/content-featured-image/references/natural-photography.md), [photographic styles and regional context](../skills/content-featured-image/references/photographic-styles-and-region.md), [visual evaluation](../skills/content-featured-image/references/visual-evaluation.md).
+
+### Hello World
+
+**Version 0.1.0.** A deliberately small installation smoke test, useful before installing a more complex skill. In a new session explicitly request:
+
+> Use the hello-world skill.
+
+Expected marker: `Hello, World! [APM-COMMUNITY-HELLO-001]`. In a separate fresh session, send an ordinary greeting; it should not invoke the skill. Verify the installed files and skill activation as well. A model can reproduce a marker without loading a package. This is not a recorded independent invocation result.
+
+**Need help?** See the [installation routes below](#2-choose-your-environment) and [repository README](../README.md) for verified package information and appropriate contact routes. Do not post confidential prompts or personal data in public issues.
+
 ## 1. Download the right package
 
 Start at [GitHub Releases](https://github.com/bizsk/business-skills-community/releases). Choose the latest stable, published release (currently [v0.3.0](https://github.com/bizsk/business-skills-community/releases/tag/v0.3.0)); a draft, preview or file on main is not a stable release. Do not select GitHub's automatic Source code archives.
