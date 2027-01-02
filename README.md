@@ -14,30 +14,21 @@ The Community collection is free for personal and internal business use under th
 | **Content Featured Image** | 1.2.0 | Develop, prompt, generate and review credible, article-specific editorial covers; nine photographic styles and independent region selection, with physical-plausibility and exact-asset checks. |
 | **Hello World** | 0.1.0 | A small installation and invocation test to help verify that a client can discover and use a skill. |
 
+## Explore the skills and try a demonstration
+
 ### Try Critical Thinking
 
-Ask your AI assistant to use Critical Thinking, Debate & Argumentation:
-
-> Our pilot reduced the time to prepare a quote from ten days to seven. The pilot only included standard quotes. What should we investigate before expanding it?
-
-Other ways to use the skill:
-
-- Challenge the assumptions behind a business case or architecture decision.
-- Find the strongest counterargument to your preferred solution.
-- Compare alternatives fairly against your evidence and constraints.
-- Practise critical thinking through interactive exercises and feedback.
-
-The skill is advisory. It supports human reasoning rather than replacing professional judgment or making decisions on your behalf.
+[Critical Thinking, Debate & Argumentation — product guide and demo](docs/install-and-use-skills.md#critical-thinking-debate--argumentation): challenge a seemingly successful AI pilot using a fictional quotation case.
 
 ### Try Content Featured Image
 
-Ask your AI assistant to use `content-featured-image` on an article or substantive summary. For example:
+[Content Featured Image — product guide and demo](docs/install-and-use-skills.md#content-featured-image): develop a credible editorial image prompt and review physical plausibility.
 
-> Write an image prompt for an article about preventive maintenance. A technician checks an asset while a colleague records a finding. Make it look like a natural everyday phone photo, without posing or studio lighting.
+### Try Hello World
 
-Choose concepts, a copyable prompt, image generation or review of an existing asset. Natural Editorial is the default. Choose also Documentary Realism, Everyday Smartphone Capture, environmental portrait, glamour/fashion, sober synthetic conflict reportage, architecture, product/still life or cinematic photography. Select region independently (European context by default); do not infer a real location, identity or event. Non-photographic illustration remains available. It checks actor/action/target, motivated gestures, functional-object orientation, completeness of paired items, mirror geometry, lighting, framing and thumbnail legibility. A generated photograph is an illustration, not proof of an actual site or event. Review or prompt requests do not authorize a new image.
+[Hello World — product guide and smoke test](docs/install-and-use-skills.md#hello-world): check your installation with an explicit invocation and a negative control.
 
-Runtime documentation: [skill instructions](skills/content-featured-image/SKILL.md), [art direction](skills/content-featured-image/references/art-direction-and-generation.md), [natural photography](skills/content-featured-image/references/natural-photography.md), [photographic styles and regional context](skills/content-featured-image/references/photographic-styles-and-region.md), [visual evaluation](skills/content-featured-image/references/visual-evaluation.md). No guarantee of photographic origin, exact optical certification or independent native-client acceptance is made.
+New to agent skills? Start with [the skill catalogue and demonstrations](docs/install-and-use-skills.md#skill-catalogue-and-demonstrations). For the editorial background, see [Pragmatic Thinking — AI agent skills](https://amerongen.me/skills/). All official downloads are attached to GitHub Releases; no separate website hosts the packages.
 
 Community v0.3.0 is a published, stable, immutable release. The earlier [v0.2.0 release](https://github.com/bizsk/business-skills-community/releases/tag/v0.2.0) remains available.
 
